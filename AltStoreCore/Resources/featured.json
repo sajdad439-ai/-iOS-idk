@@ -10,16 +10,16 @@
       "description": "تطبيق الشطرنج iQChess نسخة مدفوعة مفتوحة.",
       "localizedDescription": "تطبيق الشطرنج iQChess نسخة مدفوعة مفتوحة.",
       "version": "4.10.22",
-      "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/sajdad439-ai/-iOS-idk/releases/download/v1/app.ipa",
+      "versionDate": "2026-12-30",
+      "downloadURL": "https://github.com/sajdad439-ai/-iOS-idk/releases/download/v2/app.ipa",
       "iconURL": "https://raw.githubusercontent.com/sajdad439-ai/-iOS-idk/marketplace/AltStoreCore/Resources/app-icon.png",
-      "size": 274854021,
+      "size": 274476389,
       "versions": [
         {
           "version": "4.10.22",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/sajdad439-ai/-iOS-idk/releases/download/v1/app.ipa",
-          "size": 274854021
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/sajdad439-ai/-iOS-idk/releases/download/v2/app.ipa",
+          "size": 274476389
         }
       ]
     }
